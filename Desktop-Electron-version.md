@@ -12,4 +12,15 @@ First I added some things in the _package.json_.
 
 `"dist:linux": "electron-builder --linux AppImage"` 
 
-To the "scripts" part.
+To the "scripts" part. And:
+
+`"build": { \n
+    "appId": "com.firespindash.app",
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Game"
+    }` 
+
+Below "devDependecies"
