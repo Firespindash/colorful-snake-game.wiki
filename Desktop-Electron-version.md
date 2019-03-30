@@ -27,4 +27,4 @@ So, run the _cli.js_ with his absolute path and a name, `/node_modules/electron-
 ### An extra:
 
 In my _package.json_ appears "electron-packager" and "electron-forge" too, because I made some tests before I got make the packaged version. 
-And if you want make a packaged version for Windows or MacOs you should change "dist:linux" to "dist:windows" or mac, change the parts with "linux", change the "build" part and add different frameworks of _electron-builder_ as the **electron-winstaller** for Windows version.
+And if you want make a packaged version for Windows or MacOs you should change "dist:linux" to "dist:windows" or mac, change the parts with "linux", change the "build" part and add different frameworks of _electron-builder_ as the **electron-winstaller** for Windows version. And I recommend that you read the orginal documentation [electron-builder-github](https://github.com/electron-userland/electron-builder)
