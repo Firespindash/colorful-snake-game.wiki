@@ -8,5 +8,5 @@ Things I'd like put in the app:
 * Mobile version
 * Packaged desktop versions to Windows and MacOs
 
-List of controls is [here](https://github.com/Firespindash/colorful-snake-game/wiki/Web-version).
+List of controls is [here](https://github.com/Firespindash/colorful-snake-game/wiki/Web-version).\
  How to package the desktop version is [here](https://github.com/Firespindash/colorful-snake-game/wiki/Desktop-Electron-version) 
