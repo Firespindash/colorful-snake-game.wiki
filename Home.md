@@ -7,3 +7,5 @@ Things I'd like put in the app:
 * Menus/buttons
 * Mobile version
 * Packaged desktop versions to Windows and MacOs
+
+List of controls is [here](https://github.com/Firespindash/colorful-snake-game/wiki/Web-version).
