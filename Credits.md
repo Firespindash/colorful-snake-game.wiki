@@ -10,12 +10,12 @@ Lucas Adriel
 
 ## Tools
 
-Firefox
+Firefox\
 Atom
 
 ## Frameworks
 
-Electron
+Electron\
 Electron-builder
 
 ## License
