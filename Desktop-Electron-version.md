@@ -14,7 +14,7 @@ First I added some things in the _package.json_.
 
 To the "scripts" part. And:
 
-`"build": { \n
+`"build": {
     "appId": "com.firespindash.app",
     "linux": {
       "target": [
