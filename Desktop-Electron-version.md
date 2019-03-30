@@ -8,4 +8,8 @@ Because of that I will describe how to compile and how I made the packaging.
 
 To make this I used the frameworks: _electron-builder_, _electron-builder-lib_ and _electron-installer-appimage_.
 
-First I added some things in the _package.json_.  
+First I added some things in the _package.json_. 
+
+`"dist:linux": "electron-builder --linux AppImage"` 
+
+To the "scripts" part.
