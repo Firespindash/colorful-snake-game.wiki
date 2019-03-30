@@ -5,3 +5,6 @@ The menu is to show options and controls of the game. The list of controls is be
 * ARROW KEYS - Snake movement
 * ENTER - Disrupt 
 * R - Reload
+
+R is useful in case of bugs.\
+P is just to pause and ENTER to continue the game, it's really a little bug
