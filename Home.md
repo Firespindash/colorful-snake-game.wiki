@@ -1,4 +1,4 @@
-## Welcome to the colorful-snake-game wiki!It's also the documentation of this app.And my first documentation.XD
+## Welcome to the colorful-snake-game wiki!It's also the documentation of this app.And the first documentation created by me.XD
 
 More content for this app will come in the future, i guess.
 Things I'd like put in the app: 
