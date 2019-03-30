@@ -23,4 +23,4 @@ To the "scripts" part. And:
       "category": "Game"
     }` 
 
-Below "devDependecies"
+Below "devDependecies". After this, do the command `cd colorful-snake-game` on terminal or console and run the _cli.js_ of the electron-builder. In generally, in file structure the _cli.js_ is in: **node_modules => electron-builder => out => cli**.
