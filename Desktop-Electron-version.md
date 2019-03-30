@@ -3,7 +3,7 @@
 To package the app I used the **electron-builder**. And in my view it's little obscure and little documented.
 Because of that I will describe how to compile and how I made the packaging.
 
-To make this I used the frameworks: _electron-builder_, _electron-builder-lib_ and _electron-installer-appimage_.
+To make this I used the frameworks: _electron_, _electron-builder_, _electron-builder-lib_ and _electron-installer-appimage_.
 
 First I added some things in the _package.json_. 
 
