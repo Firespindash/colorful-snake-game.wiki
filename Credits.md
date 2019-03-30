@@ -17,3 +17,7 @@ Atom
 
 Electron
 Electron-builder
+
+## License
+
+MIT
