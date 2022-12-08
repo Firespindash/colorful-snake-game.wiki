@@ -1,7 +1,7 @@
-## This version is for desktop (only Linux for while). This part of documentation is important to obtain the truth desktop version.
+## This is the desktop version. How to obtain the true desktop version.
 
-To package the app I used the **electron-builder**. And in my view it's little obscure and little documented.
-Because of that I will describe how to compile and how I made the packaging.
+To package the app I used the **electron-builder**. And in my view it's a little obscure and poorly documented.
+Because of that I will describe how I compiled it and how I made the packaging.
 
 To make this I used the frameworks: _electron_, _electron-builder_, _electron-builder-lib_ and _electron-installer-appimage_.
 
@@ -20,11 +20,11 @@ To the "scripts" part. And:
       "category": "Game"
     }` 
 
-Below "devDependecies". After this, do the command `cd colorful-snake-game` on terminal or console and you need run the _cli.js_ of the electron-builder. In generally, in file structure the _cli.js_ is in: **node_modules => electron-builder => out => cli**.
+Below "devDependecies". After this, do the command `cd colorful-snake-game` on terminal or console and run the _cli.js_ from the electron-builder. In general, in file structure the _cli.js_ is in **node_modules => electron-builder => out => cli**.
 
-So, run the _cli.js_ with his absolute path and a name, `/node_modules/electron-builder/out/cli/cli.js Snake`. I don't know yet the parameters of the _cli.js_, but with you should add an icon, description and other things in the package.json and command line in terminal. After run this line it will start the packaging. The _cli.js_ uses the _package.json_ information to make the packaging. As the "name" for an example, to change this, put "product" in the "build" to define the product name and change the name.
+So, run the _cli.js_ with his absolute path and a name, `/node_modules/electron-builder/out/cli/cli.js Snake`. I don't know why you need to add a name when running _cli.js_. And you should also add an icon, description and other things in the package.json in order for everything to work properly. After this, it will start the packaging. The _cli.js_ uses the _package.json_ information to make the packaging. To change this name thing, put "product" in the "build" to define the product name and change the name there.
 
-### An extra:
+### Extra info:
 
-In my _package.json_ appears "electron-packager" and "electron-forge" too, because I made some tests before I got make the packaged version. 
-And if you want make a packaged version for Windows or MacOs you should change "dist:linux" to "dist:windows" or mac, change the parts with "linux", change the "build" part and add different frameworks of _electron-builder_ as the **electron-winstaller** for Windows version. And I recommend that you read the orginal documentation [electron-builder-github](https://github.com/electron-userland/electron-builder)
+In my _package.json_ appears "electron-packager" and "electron-forge" too, because I made some tests before I made the packaged version. 
+And if you want to make a packaged version for Windows or MacOs you just need to change "dist:linux" to "dist:windows" or "dist:macos", the parts with "linux", the "build" part and use a different framework from _electron-builder_, use the **electron-winstaller** for the Windows version, for example. And I recommend that you see the original documentation of [electron-builder-github](https://github.com/electron-userland/electron-builder)
