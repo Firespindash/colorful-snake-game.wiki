@@ -1,5 +1,6 @@
 ## This is the desktop version. How to obtain the true desktop version.
 
+WARNING: It may not work anymore, mainly because of its dependencies.
 To package the app I used the **electron-builder**. And in my view it's a little obscure and poorly documented.
 Because of that I will describe how I compiled it and how I made the packaging.
 
@@ -27,4 +28,4 @@ So, run the _cli.js_ with his absolute path and a name, `/node_modules/electron-
 ### Extra info:
 
 In my _package.json_ appears "electron-packager" and "electron-forge" too, because I made some tests before I made the packaged version. 
-And if you want to make a packaged version for Windows or MacOs you just need to change "dist:linux" to "dist:windows" or "dist:macos", the parts with "linux", the "build" part and use a different framework from _electron-builder_, use the **electron-winstaller** for the Windows version, for example. And I recommend that you see the original documentation of [electron-builder-github](https://github.com/electron-userland/electron-builder)
+And if you want to make a packaged version for Windows or MacOs you just need to change "dist:linux" to "dist:windows" or "dist:macos", the parts with "linux", the "build" part and use a different framework from _electron-builder_, use the **electron-winstaller** for the Windows version, for example. And I recommend that you see the original documentation of [electron-builder-github](https://github.com/electron-userland/electron-builder).
